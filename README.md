@@ -1,6 +1,6 @@
 # Fawad Karimi
 
-**Data scientist** working on ML models and agentic AI — with a focus on tabular data. Based in Germany.
+**Data scientist** working on ML models and agentic AI.
 
 I care about the unglamorous parts: framing the problem, checking for leakage, and making a model trustworthy enough to hand a decision to. Physics background, Python-first.
 
