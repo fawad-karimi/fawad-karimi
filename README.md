@@ -48,4 +48,4 @@ show.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/fawadkarimi/?utm_source=github&utm_medium=profile&utm_campaign=profile-readme) · [fawad.karimi@pm.me](mailto:fawad.karimi@pm.me)
+For roles, collaborations, or questions: [LinkedIn](https://www.linkedin.com/in/fawadkarimi/?utm_source=github&utm_medium=profile&utm_campaign=profile-readme) · [fawad.karimi@pm.me](mailto:fawad.karimi@pm.me)
