@@ -10,9 +10,9 @@ I care about the unglamorous parts: framing the problem, checking for leakage, a
 
 | Project | What it shows |
 | --- | --- |
-| **[tabpfn-agentic-ml](https://github.com/efka84/tabpfn-agentic-ml)** | TabPFN as the prediction layer for data-science agents — classification, regression with prediction intervals, forecasting, SHAP, KV-cache inference, a reproducible environment, and CI. |
-| **[fastapi_webapp_dictionary](https://github.com/efka84/fastapi_webapp_dictionary)** | A small FastAPI service with routes, a data layer, and a model — building beyond notebooks. |
-| **[Simion-Lua](https://github.com/efka84/Simion-Lua)** | Ion-optics simulation from my physics work — numerical experiments and reproducible simulation setups. |
+| **[tabpfn-agentic-ml](https://github.com/fawad-karimi/tabpfn-agentic-ml)** | TabPFN as the prediction layer for data-science agents — classification, regression with prediction intervals, forecasting, SHAP, KV-cache inference, a reproducible environment, and CI. |
+| **[fastapi_webapp_dictionary](https://github.com/fawad-karimi/fastapi_webapp_dictionary)** | A small FastAPI service with routes, a data layer, and a model — building beyond notebooks. |
+| **[Simion-Lua](https://github.com/fawad-karimi/Simion-Lua)** | Ion-optics simulation from my physics work — numerical experiments and reproducible simulation setups. |
 
 ## Toolbox
 
