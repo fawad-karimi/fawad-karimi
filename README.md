@@ -13,7 +13,7 @@ subset.
 | --- | --- |
 | **[tabpfn-agentic-ml](https://github.com/fawad-karimi/tabpfn-agentic-ml)** | TabPFN as the prediction layer for data-science agents — classification, prediction intervals, forecasting, SHAP, KV-cache inference, a reproducible `uv` environment, and CI. An independent educational build on the DeepLearning.AI TabPFN course. |
 | **[fastapi_webapp_dictionary](https://github.com/fawad-karimi/fastapi_webapp_dictionary)** | A small FastAPI service with routes, a data layer, and a model — shipping beyond notebooks. |
-| **[Simion-Lua](https://github.com/fawad-karimi/Simion-Lua)** | Ion-optics simulation from my physics years — numerical experiments and reproducible setups. |
+| **[Time-of-flight spectrometer optimization](https://github.com/fawad-karimi/optimization-of-time-of-flight-spectrometer)** | SIMION model of a TOF spectrometer — a genetic algorithm tunes electrode voltages for transmission and flight-time resolution. |
 
 ## What I've shipped
 
