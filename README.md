@@ -17,7 +17,7 @@ subset.
 
 ## What I've shipped
 
-- **Consulting:** extracted data from PDF tax forms, wrote Python tooling for
+- **Consulting:** extracted data from PDF tax forms, wrote Python and Alteryx tooling for
   auditors, and built Power BI dashboards for customs analytics on cargo
   worldwide.
 - **FMCG:** senior data scientist on monthly reports for a global consumer-goods
